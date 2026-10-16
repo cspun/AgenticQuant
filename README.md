@@ -69,11 +69,3 @@ The semantic rates are summaries of the saved **AI rubric ratings**, not employe
 The released scripts reproduce the numerical study and aggregation of recorded language results. They do not regenerate the original conversational model outputs: exact historical model snapshots, all original prompts, and raw replies are not available. Within-case A/B/C ordering is preserved, while corpus order and case identifiers have been changed for de-identification. No contributor names, original workbook, identity crosswalk, or contributor-level grouping is included.
 
 The protective-put analysis uses premium charged once, zero financing cost, and terminal P&L normalized by initial stock notional. Its loss bound is not an interim drawdown bound. Missing quote timestamps and displayed sizes prevent the archived catalogue from establishing executable prices.
-
-## Build the paper
-
-```bash
-python manuscript/build.py
-```
-
-This requires a local TeX installation. It does not run the experiments. Replace `\repositorylink` in `manuscript/main.tex` with the anonymous repository URL before submission. The numerical study can be reproduced without installing LaTeX.
