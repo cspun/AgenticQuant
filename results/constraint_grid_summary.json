@@ -1,0 +1,12 @@
+{
+  "constructed_requests": 648,
+  "real_quote_rows_reused": 3,
+  "exact_feasible_set_matches": 648,
+  "cases_with_at_least_one_feasible": 60,
+  "cases_with_no_feasible": 588,
+  "returned_candidates": 144,
+  "false_positive_candidates": 0,
+  "false_negative_candidates": 0,
+  "nearest_strike_ceil_feasible_cases": 48,
+  "interpretation": "Designed software-control test, NOT 648 independent market observations or a predictive accuracy benchmark."
+}

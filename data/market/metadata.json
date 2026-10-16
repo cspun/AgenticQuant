@@ -1,0 +1,14 @@
+{
+  "instrument_universe": "Three same-expiry TSLA puts",
+  "expiry": "2026-08-21",
+  "valuation_date": "2026-05-22",
+  "valuation_date_status": "reference date reported with the archive; not a quote timestamp",
+  "contract_multiplier": 100,
+  "multiplier_status": "assumed standard multiplier for this illustration",
+  "risk_free_rate_for_delta_inversion": 0.05,
+  "observed_spot": false,
+  "spot_method": "median of three Black-Scholes delta inversions",
+  "quote_timestamps_available": false,
+  "displayed_sizes_available": false,
+  "purpose": "Offline payoff and constraint illustration; no live execution or historical option backtest."
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "verified_csv_rows": {
+    "simulation_macro.csv": 7,
+    "simulation_cells.csv": 112,
+    "simulation_sensitivity.csv": 36,
+    "simulation_convergence.csv": 64
+  },
+  "constraint_grid": "matched",
+  "budget_trace": "matched",
+  "semantic_aggregation": "matched",
+  "absolute_tolerance": 1e-08,
+  "relative_tolerance": 1e-09
+}
+

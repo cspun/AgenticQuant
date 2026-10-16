@@ -1,0 +1,89 @@
+{
+  "study_id": "agentquant_static_hedging_v1",
+  "terminal_paths": 320000,
+  "cells": 16,
+  "paths_per_cell": 20000,
+  "paired_balanced_minus_unhedged_es5_improvement_pp": 19.56174272246522,
+  "conditional_bootstrap_percentile_interval_pp": [
+    19.449171640710063,
+    19.66250565165223
+  ],
+  "interpretation": "Monte Carlo uncertainty conditional on the 16 fixed synthetic cells and pricing assumptions; not live performance, human validation, or alpha.",
+  "config_sha256": "031fd1a1f61d8b40d7a748cbf50bbe15dc2ce8425de5f43afec7d3981c60762f",
+  "study_method": "two_objective_static_hedging"
+}
+
+MACRO
+[
+  {
+    "policy": "unhedged",
+    "premium_pct": 0.0,
+    "mean_pct": 1.5840435579438905,
+    "var5_pct": -22.57599211167945,
+    "es5_pct": -27.70499992494034,
+    "prob_loss20_pct": 8.6415625,
+    "protection_pp": 0.0,
+    "upside_capture_pct": 100.0
+  },
+  {
+    "policy": "one_95_put",
+    "premium_pct": 3.1432572024751186,
+    "mean_pct": 1.9671486948832482,
+    "var5_pct": -8.14325720247512,
+    "es5_pct": -8.14325720247512,
+    "prob_loss20_pct": 0.0,
+    "protection_pp": 10.188011132813397,
+    "upside_capture_pct": 86.77745782847086
+  },
+  {
+    "policy": "one_ATM_put",
+    "premium_pct": 5.01329870983916,
+    "mean_pct": 2.0441942639138793,
+    "var5_pct": -5.01329870983916,
+    "es5_pct": -5.013298709839159,
+    "prob_loss20_pct": 0.0,
+    "protection_pp": 13.317969625449356,
+    "upside_capture_pct": 77.29343687583196
+  },
+  {
+    "policy": "legacy_delta_nearest",
+    "premium_pct": 10.307246965268405,
+    "mean_pct": 3.1631629958919523,
+    "var5_pct": -13.7874722343659,
+    "es5_pct": -14.546574742249243,
+    "prob_loss20_pct": 2.8356250000000003,
+    "protection_pp": 39.197420779489306,
+    "upside_capture_pct": 54.55245595276852
+  },
+  {
+    "policy": "lowest_cost",
+    "premium_pct": 1.2520126287092572,
+    "mean_pct": 1.6979351330835093,
+    "var5_pct": -15.309785169064341,
+    "es5_pct": -15.744475462456949,
+    "prob_loss20_pct": 0.0,
+    "protection_pp": 3.3735664305617545,
+    "upside_capture_pct": 95.28248574138058
+  },
+  {
+    "policy": "balanced",
+    "premium_pct": 3.1432572024751186,
+    "mean_pct": 1.9671486948832482,
+    "var5_pct": -8.14325720247512,
+    "es5_pct": -8.14325720247512,
+    "prob_loss20_pct": 0.0,
+    "protection_pp": 10.188011132813397,
+    "upside_capture_pct": 86.77745782847086
+  },
+  {
+    "policy": "strongest_protection",
+    "premium_pct": 7.99833164800476,
+    "mean_pct": 1.7911197591174108,
+    "var5_pct": -2.9983316480047604,
+    "es5_pct": -2.9983316480047604,
+    "prob_loss20_pct": 0.0,
+    "protection_pp": 15.332936687283757,
+    "upside_capture_pct": 61.448914299762755
+  }
+]
+

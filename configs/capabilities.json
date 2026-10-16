@@ -1,0 +1,14 @@
+{
+  "company_action_namespace": "practitioner_57_templates",
+  "namespaces_equivalent": false,
+  "implemented_financial_route": "long_equity_static_protective_put",
+  "implemented_market_evidence": "three archived TSLA put quote rows",
+  "other_routes": "unsupported or analysis-only; no automatic proxy substitution",
+  "engine": "offline protective-put reference implementation",
+  "execution_permission": "none",
+  "data_freshness_verification": "not implemented; archive timestamp and sizes absent",
+  "quote_evidence_mode": "checks presence of timestamp and available ask size only; never authorizes execution",
+  "claims_validation": "specified structured fields, not exhaustive free-text verification",
+  "selection_policy": "two-objective Pareto representatives: premium and terminal loss",
+  "preliminary_action_namespace": "preliminary_12_action_comparison"
+}

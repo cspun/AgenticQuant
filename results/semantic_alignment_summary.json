@@ -1,0 +1,17 @@
+{
+  "n_requests": 108,
+  "n_candidate_judgments": 324,
+  "first_candidate_directly_aligned": 90,
+  "first_candidate_alignment_rate": 0.8333333333333334,
+  "any_candidate_directly_aligned": 96,
+  "any_candidate_alignment_rate": 0.8888888888888888,
+  "no_fully_aligned_candidate": 12,
+  "candidate_score_counts": {
+    "0": 54,
+    "1": 156,
+    "2": 114
+  },
+  "evaluation_method": "single unblinded language-model semantic assessment",
+  "independent_human_reference_labels": false,
+  "rubric_sha256": "0165cbe3066c8d969b5642234d4b33d5b68d29bc46f68f00fcc14d311480f124"
+}

@@ -1,0 +1,107 @@
+{
+  "snapshot_date_status": "2026-05-22 is manuscript-reported, not stored in the CSV",
+  "days_to_expiry": 91,
+  "risk_free_rate_assumed": 0.05,
+  "reconstructed_spots": [
+    417.2707646706153,
+    417.2246679142345,
+    417.2511000970422
+  ],
+  "spot_median": 417.2511000970422,
+  "max_spot_difference": 0.04609675638079125,
+  "quote_rows": 3,
+  "quote_timestamps_present": 0,
+  "quote_sizes_present": 0,
+  "contract_master_verification": "not available",
+  "candidates": [
+    {
+      "instrument_id": "TSLA260821P00420000",
+      "underlying": "TSLA",
+      "expiry": "2026-08-21",
+      "strike": 420.0,
+      "contracts": 1,
+      "multiplier": 100,
+      "ask": 39.3,
+      "premium": 3929.9999999999995,
+      "premium_fraction": 0.09418788827844862,
+      "notional_coverage": 1.0,
+      "worst_terminal_loss": 0.08759976927212731,
+      "stress_return_minus30": -0.08759976927212726,
+      "upside_return_plus20": 0.10581211172155124,
+      "relative_spread": 0.012804097311139566,
+      "delta": -0.4448,
+      "provenance": "archived_snapshot; timestamp absent; assumed multiplier",
+      "execution_status": "UNVERIFIED_NOT_AUTHORIZED",
+      "risk_units": "fraction_of_initial_stock_notional"
+    },
+    {
+      "instrument_id": "TSLA260821P00430000",
+      "underlying": "TSLA",
+      "expiry": "2026-08-21",
+      "strike": 430.0,
+      "contracts": 1,
+      "multiplier": 100,
+      "ask": 44.95,
+      "premium": 4495.0,
+      "premium_fraction": 0.10772889511746224,
+      "notional_coverage": 1.0,
+      "worst_terminal_loss": 0.07717439232527623,
+      "stress_return_minus30": -0.07717439232527609,
+      "upside_return_plus20": 0.09227110488253763,
+      "relative_spread": 0.011185682326621923,
+      "delta": -0.4866,
+      "provenance": "archived_snapshot; timestamp absent; assumed multiplier",
+      "execution_status": "UNVERIFIED_NOT_AUTHORIZED",
+      "risk_units": "fraction_of_initial_stock_notional"
+    },
+    {
+      "instrument_id": "TSLA260821P00410000",
+      "underlying": "TSLA",
+      "expiry": "2026-08-21",
+      "strike": 410.0,
+      "contracts": 1,
+      "multiplier": 100,
+      "ask": 34.1,
+      "premium": 3410.0,
+      "premium_fraction": 0.08172536870979893,
+      "notional_coverage": 1.0,
+      "worst_terminal_loss": 0.09910363348934248,
+      "stress_return_minus30": -0.09910363348934238,
+      "upside_return_plus20": 0.11827463129020092,
+      "relative_spread": 0.014771048744460856,
+      "delta": -0.4029,
+      "provenance": "archived_snapshot; timestamp absent; assumed multiplier",
+      "execution_status": "UNVERIFIED_NOT_AUTHORIZED",
+      "risk_units": "fraction_of_initial_stock_notional"
+    }
+  ],
+  "cashflow_convention": "Option outlay charged once; zero financing; P&L normalized by initial stock notional; not a mark-to-market backtest",
+  "strict_quote_evidence_result": {
+    "status": "NO_FEASIBLE_CANDIDATE",
+    "candidates": [],
+    "rejections": [
+      {
+        "instrument": "TSLA260821P00420000",
+        "reasons": [
+          "MISSING_DISPLAYED_SIZE",
+          "MISSING_QUOTE_TIMESTAMP"
+        ]
+      },
+      {
+        "instrument": "TSLA260821P00430000",
+        "reasons": [
+          "MISSING_DISPLAYED_SIZE",
+          "MISSING_QUOTE_TIMESTAMP"
+        ]
+      },
+      {
+        "instrument": "TSLA260821P00410000",
+        "reasons": [
+          "MISSING_DISPLAYED_SIZE",
+          "MISSING_QUOTE_TIMESTAMP"
+        ]
+      }
+    ],
+    "execution_status": "UNVERIFIED_NOT_AUTHORIZED"
+  }
+}

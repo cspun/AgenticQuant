@@ -1,0 +1,5 @@
+model_label_as_reported,condition,n,top1,clarify,fields,catalogue_policy
+Claude Sonnet 5,Direct,24,17,16,16,
+Claude Sonnet 5,Product,24,24,22,17,24
+GPT-5.6-sol,Direct,24,24,22,16,
+GPT-5.6-sol,Product,24,24,21,20,24

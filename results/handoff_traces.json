@@ -1,0 +1,53 @@
+[
+  {
+    "case_id": "intent_108",
+    "source_fact": "10 TSLA shares; asks for options protection",
+    "initial_status": "NEEDS_CLARIFICATION",
+    "missing": [
+      "horizon",
+      "premium budget",
+      "acceptable residual loss"
+    ],
+    "illustrative_completion": {
+      "horizon_days": 91,
+      "min_coverage": 0.8,
+      "max_coverage": 1.0,
+      "budget": 10000,
+      "max_terminal_loss": 0.3
+    },
+    "completion_is_human_confirmed": false,
+    "result": "NO_FEASIBLE_CANDIDATE"
+  },
+  {
+    "case_id": "intent_078",
+    "source_fact": "200 MU shares; two-month protection",
+    "result": "NO_MATCHING_UNDERLYING_IN_ARCHIVE",
+    "proxy_substitution_performed": false
+  },
+  {
+    "case_id": "intent_082",
+    "source_fact": "100 AMZN shares; interim decline and later recovery",
+    "result": "NO_MATCHING_UNDERLYING_IN_ARCHIVE",
+    "proxy_substitution_performed": false
+  },
+  {
+    "case_id": "intent_105",
+    "source_fact": "10000 PDD shares; next earnings protection",
+    "result": "NO_MATCHING_UNDERLYING_IN_ARCHIVE",
+    "proxy_substitution_performed": false
+  },
+  {
+    "case_id": "intent_095",
+    "source_fact": "Pre-IPO restricted shares; early exit request",
+    "result": "UNSUPPORTED_SPECIALIST_ROUTE",
+    "proxy_substitution_performed": false
+  },
+  {
+    "case_id": "synthetic_complete_TSLA",
+    "source_fact": "Researcher-defined 100-share TSLA protective-put illustration",
+    "result": "ARCHIVE_ANALYSIS_FEASIBLE",
+    "candidate_count": 3,
+    "human_confirmed": false,
+    "live_execution_verified": false
+  }
+]

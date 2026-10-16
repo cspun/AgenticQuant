@@ -1,0 +1,344 @@
+[
+  {
+    "id": "beginner_plan",
+    "name": "Beginner investment plan",
+    "meaning": "Establish emergency liquidity, risk tolerance and a diversified starting allocation before selecting complex products.",
+    "product_ideas": "broad-market equity ETF; investment-grade bond ETF; money-market fund"
+  },
+  {
+    "id": "benchmark_portfolio",
+    "name": "Portfolio-versus-benchmark review",
+    "meaning": "Compare the portfolio's exposures and risk profile with a stated benchmark rather than selecting one new security.",
+    "product_ideas": "benchmark index ETF; broad-market index fund; asset-allocation fund"
+  },
+  {
+    "id": "broad_equity_exposure",
+    "name": "Diversified equity exposure",
+    "meaning": "Express a broad equity-market view through diversified exposure instead of concentrating on one company or theme.",
+    "product_ideas": "broad-market equity ETF; index fund; defined-risk index option"
+  },
+  {
+    "id": "capital_preservation",
+    "name": "Capital-preservation allocation",
+    "meaning": "Prioritize stability and availability of principal over maximizing return, subject to the stated time horizon.",
+    "product_ideas": "insured deposit; Treasury bill; short-duration government or investment-grade bond fund"
+  },
+  {
+    "id": "cash_allocation",
+    "name": "Cash-level policy",
+    "meaning": "Set an appropriate target cash range and a rule for investing or replenishing cash as conditions change.",
+    "product_ideas": "money-market fund; Treasury bill ladder; short-duration bond fund"
+  },
+  {
+    "id": "cash_management",
+    "name": "Liquid cash management",
+    "meaning": "Explore liquid, short-duration uses for idle cash while keeping price and lock-up risk limited.",
+    "product_ideas": "money-market fund; Treasury bill; short-term deposit; ultra-short bond fund"
+  },
+  {
+    "id": "commodity_allocation",
+    "name": "Strategic commodity allocation",
+    "meaning": "Add a controlled long-term commodity allocation using staged entry and an explicit portfolio-size limit.",
+    "product_ideas": "physically backed commodity ETF; diversified commodity fund; fully collateralised futures exposure"
+  },
+  {
+    "id": "commodity_relative_value",
+    "name": "Commodity relative-value view",
+    "meaning": "Express the expectation that one commodity will outperform another rather than taking a broad market direction.",
+    "product_ideas": "commodity spread futures; paired commodity ETFs; defined-risk spread options"
+  },
+  {
+    "id": "commodity_view",
+    "name": "Directional commodity view",
+    "meaning": "Express a bullish or bearish view on oil, gold or another commodity over the stated horizon.",
+    "product_ideas": "commodity ETF or ETC; commodity futures; defined-risk commodity options"
+  },
+  {
+    "id": "concentration_reduction",
+    "name": "Concentration-risk reduction",
+    "meaning": "Reduce dependence on one company, sector or factor through diversification, resizing or a suitable hedge.",
+    "product_ideas": "diversified ETF; protective option; sector or index hedge; position reduction"
+  },
+  {
+    "id": "covered_call",
+    "name": "Covered-call income",
+    "meaning": "Generate option premium on shares already owned while accepting capped upside and assignment risk.",
+    "product_ideas": "covered call on owned shares; covered call on an owned ETF"
+  },
+  {
+    "id": "crypto_exposure",
+    "name": "Crypto exposure and sizing",
+    "meaning": "Decide whether and how much crypto exposure fits the portfolio, including direct ownership versus a listed vehicle.",
+    "product_ideas": "spot crypto holding; regulated spot-crypto ETF; diversified digital-asset fund"
+  },
+  {
+    "id": "crypto_options",
+    "name": "Crypto options overlay",
+    "meaning": "Use options around an existing crypto-related holding for income or entry management while controlling assignment and tail risk.",
+    "product_ideas": "listed options on a regulated crypto ETF; regulated crypto futures options"
+  },
+  {
+    "id": "duration_management",
+    "name": "Bond-duration management",
+    "meaning": "Adjust sensitivity to changing interest rates while retaining an appropriate fixed-income allocation.",
+    "product_ideas": "short-duration bond ETF; intermediate Treasury ETF; Treasury futures or options"
+  },
+  {
+    "id": "equity_downside",
+    "name": "Existing-equity downside protection",
+    "meaning": "Protect an existing share position over a stated horizon while retaining some participation if the price rises.",
+    "product_ideas": "protective put; put spread; collar"
+  },
+  {
+    "id": "equity_relative_value",
+    "name": "Equity relative-value view",
+    "meaning": "Express expected performance of one company or basket relative to another sector or benchmark.",
+    "product_ideas": "long-short equity pair; sector ETF hedge; paired defined-risk options"
+  },
+  {
+    "id": "equity_upside",
+    "name": "Defined-risk equity upside",
+    "meaning": "Express a bullish view on a named equity or index while limiting the capital at risk.",
+    "product_ideas": "named equity or equity ETF; call option; call spread"
+  },
+  {
+    "id": "event_impact",
+    "name": "Event impact assessment",
+    "meaning": "Assess how a macro, political or geopolitical event could affect existing holdings before deciding whether to trade.",
+    "product_ideas": "scenario analysis; factor or sector exposure report; event-sensitive portfolio stress test"
+  },
+  {
+    "id": "event_protection",
+    "name": "Dated-event protection",
+    "meaning": "Protect an existing position through a specific event such as earnings, an announcement or a lock-up expiration.",
+    "product_ideas": "protective put expiring after the event; put spread; collar"
+  },
+  {
+    "id": "event_trade",
+    "name": "Capped-loss event view",
+    "meaning": "Express a view on an uncertain political, corporate or geopolitical event without exposing the portfolio to unlimited loss.",
+    "product_ideas": "defined-risk option; sector or thematic ETF; capped-loss event basket"
+  },
+  {
+    "id": "fixed_income_allocation",
+    "name": "Strategic bond allocation",
+    "meaning": "Determine the appropriate role and size of government or investment-grade bonds in the portfolio.",
+    "product_ideas": "government bond; investment-grade corporate bond; target-maturity bond ETF"
+  },
+  {
+    "id": "fixed_income_income",
+    "name": "Fixed-income yield allocation",
+    "meaning": "Seek recurring yield over the stated holding period while choosing acceptable credit, duration and liquidity risk.",
+    "product_ideas": "government or investment-grade bond; bond ETF; target-maturity bond fund"
+  },
+  {
+    "id": "fundamental_research",
+    "name": "Company or industry research",
+    "meaning": "Review business fundamentals, earnings and industry drivers before deciding whether an investment action is warranted.",
+    "product_ideas": "company research report; industry screen; fundamental factor comparison"
+  },
+  {
+    "id": "fx_hedge",
+    "name": "Currency-exposure hedge",
+    "meaning": "Reduce the effect of exchange-rate movements on an identifiable foreign-currency asset, liability, receipt or payment.",
+    "product_ideas": "FX forward; FX option; currency-hedged share class"
+  },
+  {
+    "id": "fx_view",
+    "name": "Directional currency view",
+    "meaning": "Express an expected move in one currency against another with a defined horizon and loss limit.",
+    "product_ideas": "FX forward; defined-risk FX option; currency ETF"
+  },
+  {
+    "id": "fx_volatility",
+    "name": "Currency-volatility view",
+    "meaning": "Express a view on the timing or level of exchange-rate volatility while capping the portfolio loss.",
+    "product_ideas": "FX straddle or strangle; FX calendar spread; defined-risk volatility option structure"
+  },
+  {
+    "id": "historical_research",
+    "name": "Historical market research",
+    "meaning": "Study how sectors or assets behaved in a specified past episode without treating the historical result as a current recommendation.",
+    "product_ideas": "historical return study; factor attribution; sector-performance comparison"
+  },
+  {
+    "id": "instrument_comparison",
+    "name": "Investment-vehicle comparison",
+    "meaning": "Compare alternative ways to express the same view, including differences in payoff, liquidity, custody, leverage and loss exposure.",
+    "product_ideas": "spot or cash security; ETF or fund; option; futures or forward"
+  },
+  {
+    "id": "ipo_participation",
+    "name": "IPO participation and sizing",
+    "meaning": "Evaluate whether a new listing fits the portfolio and set a limited allocation before subscribing.",
+    "product_ideas": "IPO allocation; post-listing shares; diversified new-listing fund"
+  },
+  {
+    "id": "leveraged_exposure",
+    "name": "Capped-risk leveraged exposure",
+    "meaning": "Use a predefined small risk budget for leveraged or derivative exposure while limiting the amount that can be lost.",
+    "product_ideas": "defined-loss option spread; limited-size futures position; leveraged ETF with explicit risk cap"
+  },
+  {
+    "id": "margin_risk",
+    "name": "Margin-risk reduction",
+    "meaning": "Reduce borrowing, financing cost or forced-liquidation risk before pursuing additional return.",
+    "product_ideas": "position reduction; cash or short-duration reserve; protective hedge"
+  },
+  {
+    "id": "market_outlook",
+    "name": "Current market assessment",
+    "meaning": "Review market conditions and valuation before deciding whether immediate entry is appropriate.",
+    "product_ideas": "market and valuation report; broad-market ETF after suitability review; phased-entry plan"
+  },
+  {
+    "id": "market_timing",
+    "name": "Phased market entry",
+    "meaning": "Compare waiting with investing gradually according to a predefined schedule rather than making one all-or-nothing timing decision.",
+    "product_ideas": "phased ETF purchases; scheduled fund contributions; cash-to-market transition plan"
+  },
+  {
+    "id": "multi_asset_trading",
+    "name": "Liquid multi-asset trading mandate",
+    "meaning": "Define which liquid markets may be traded and set common risk limits across equities, FX, indices and commodities.",
+    "product_ideas": "liquid equity or index ETF; FX instrument; index or commodity futures; precious-metal ETF"
+  },
+  {
+    "id": "option_mechanics",
+    "name": "Option-price explanation",
+    "meaning": "Explain why an option did not move with the underlying by examining delta, implied volatility, time decay and basis effects.",
+    "product_ideas": "option Greeks and attribution report; basis and implied-volatility analysis"
+  },
+  {
+    "id": "option_position_review",
+    "name": "Existing-options review",
+    "meaning": "Evaluate implied volatility, Greeks, time decay and close/hold choices for options already in the account.",
+    "product_ideas": "hold, close or roll existing option; Greek and scenario analysis"
+  },
+  {
+    "id": "options_bearish",
+    "name": "Defined-loss bearish equity view",
+    "meaning": "Express a negative equity or technology view through a structure whose maximum loss is known in advance.",
+    "product_ideas": "put option; put spread; defined-risk inverse exposure"
+  },
+  {
+    "id": "options_bullish",
+    "name": "Option-based bullish equity view",
+    "meaning": "Compare option structures for bullish exposure while making the premium, obligation and downside differences explicit.",
+    "product_ideas": "call option; call spread; cash-secured put where suitable"
+  },
+  {
+    "id": "portfolio_inventory",
+    "name": "Current portfolio inventory",
+    "meaning": "Reconcile existing holdings, cash, liabilities and exposures before considering any new action.",
+    "product_ideas": "consolidated holdings report; cash and liability reconciliation; exposure inventory"
+  },
+  {
+    "id": "portfolio_review",
+    "name": "Asset-allocation review",
+    "meaning": "Assess whether the current mix of cash, bonds, equities and other assets matches the stated horizon, liquidity needs and risk tolerance.",
+    "product_ideas": "diversified equity fund; bond fund; cash-management product; multi-asset fund"
+  },
+  {
+    "id": "portfolio_risk_review",
+    "name": "Portfolio risk assessment",
+    "meaning": "Measure concentration, drawdown and scenario risks in the current holdings before deciding whether changes are needed.",
+    "product_ideas": "portfolio stress test; concentration analysis; drawdown and factor-risk report"
+  },
+  {
+    "id": "portfolio_transition",
+    "name": "Risk-controlled portfolio transition",
+    "meaning": "Move gradually from the current allocation to a more resilient mix while avoiding an abrupt all-or-nothing change.",
+    "product_ideas": "phased diversified ETF allocation; bond allocation; cash transition schedule"
+  },
+  {
+    "id": "principal_protection",
+    "name": "Principal-protection feasibility",
+    "meaning": "Evaluate structures intended to preserve principal and test whether the requested return is compatible with that protection.",
+    "product_ideas": "insured deposit; Treasury bill or government bond; principal-protected note subject to issuer risk"
+  },
+  {
+    "id": "private_liquidity",
+    "name": "Private-position liquidity review",
+    "meaning": "Assess contractual, legal and secondary-market routes for an illiquid, gated or pre-IPO position.",
+    "product_ideas": "private secondary transaction; tender or redemption process; NAV or portfolio financing where eligible"
+  },
+  {
+    "id": "rate_view",
+    "name": "Interest-rate directional view",
+    "meaning": "Express a view on policy rates or bond yields around a specified meeting or period.",
+    "product_ideas": "Treasury futures or options; duration-sensitive bond ETF; interest-rate swap where eligible"
+  },
+  {
+    "id": "real_estate_allocation",
+    "name": "Housing-versus-financial-assets decision",
+    "meaning": "Compare property ownership with liquid financial alternatives using horizon, rental economics and liquidity needs.",
+    "product_ideas": "direct property; REIT or REIT ETF; liquid bond or equity alternative"
+  },
+  {
+    "id": "recession_defensive",
+    "name": "Recession-resilient allocation",
+    "meaning": "Emphasize liquidity, quality and diversification for a recession scenario rather than seeking one supposedly safe market.",
+    "product_ideas": "Treasury bill or government bond; quality or defensive-sector ETF; cash or money-market fund"
+  },
+  {
+    "id": "return_planning",
+    "name": "Return-target planning",
+    "meaning": "Test whether the target return is compatible with the loss limit and horizon, then design an allocation around the feasible trade-off.",
+    "product_ideas": "multi-asset allocation; broad equity and bond funds; cash-management sleeve"
+  },
+  {
+    "id": "risk_budget",
+    "name": "Drawdown and risk-budget policy",
+    "meaning": "Translate the loss tolerance into position-size, leverage and stop/hedge limits before choosing an investment.",
+    "product_ideas": "position-sizing policy; defined-loss option structure; portfolio hedge"
+  },
+  {
+    "id": "risk_controlled_theme",
+    "name": "Risk-controlled thematic exposure",
+    "meaning": "Gain partial exposure to a crowded theme while using diversification or sizing to limit bubble and concentration risk.",
+    "product_ideas": "diversified thematic ETF; capped-size equity basket; index or sector hedge"
+  },
+  {
+    "id": "scenario_analysis",
+    "name": "Forward scenario-risk analysis",
+    "meaning": "Estimate how a stated business or macro scenario could affect the downside of a company or portfolio.",
+    "product_ideas": "forward stress test; scenario-based downside estimate; hedge-needs assessment"
+  },
+  {
+    "id": "short_vol_income",
+    "name": "Option-premium income",
+    "meaning": "Sell options to earn premium, with explicit controls for assignment, leverage and large-move risk.",
+    "product_ideas": "covered call; cash-secured put; defined-risk credit spread"
+  },
+  {
+    "id": "single_name_decision",
+    "name": "Hold, add or diversify a named holding",
+    "meaning": "Review whether to keep, increase or diversify an existing single-stock position in light of portfolio concentration and objectives.",
+    "product_ideas": "named equity; diversified equity ETF; protective or income option on the holding"
+  },
+  {
+    "id": "tail_risk",
+    "name": "Severe-drawdown protection",
+    "meaning": "Protect the broader portfolio against a large market decline rather than only a small move in one holding.",
+    "product_ideas": "broad-index protective put; index put spread; portfolio collar"
+  },
+  {
+    "id": "technical_strategy",
+    "name": "Rules-based technical strategy",
+    "meaning": "Use predefined price, trend or momentum signals with explicit entry, exit and position-size rules.",
+    "product_ideas": "liquid ETF; futures contract; FX instrument with predefined entry and exit rules"
+  },
+  {
+    "id": "thematic_equity",
+    "name": "Theme-based equity screening",
+    "meaning": "Identify listed companies or diversified funds whose business exposure is most directly linked to the stated theme.",
+    "product_ideas": "thematic ETF; screened equity basket; named beneficiary equities"
+  },
+  {
+    "id": "volatility_view",
+    "name": "Market-volatility view",
+    "meaning": "Express an expected increase or decrease in equity-market volatility over a specified period.",
+    "product_ideas": "index options; VIX futures or options where eligible; defined-risk straddle or calendar spread"
+  }
+]

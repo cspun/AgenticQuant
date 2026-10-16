@@ -1,0 +1,9 @@
+{
+  "description": "Aggregate counts from the preliminary 24-request, two-interface prompt comparison.",
+  "collection_units": 4,
+  "case_level_outputs": 96,
+  "raw_chat_responses_available": false,
+  "exact_original_prompts_available": false,
+  "model_identifiers": "Recorded interface labels; no immutable API snapshot.",
+  "reproduction_scope": "Arithmetic aggregation of released counts, not a rerun of model generation."
+}

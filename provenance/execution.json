@@ -1,0 +1,101 @@
+[
+  {
+    "step": "unit_tests",
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests"
+    ],
+    "started_utc": "2026-10-16T01:41:12.295228+00:00",
+    "finished_utc": "2026-10-16T01:41:15.806624+00:00",
+    "return_code": 0,
+    "log": "provenance/unit_tests.log",
+    "sha256": "1e757d8554a54817afbd178109ec478e965de3f95115719b7a6f4b848f020b75"
+  },
+  {
+    "step": "intent_summary",
+    "command": [
+      "python",
+      "scripts/aggregate_intents.py"
+    ],
+    "started_utc": "2026-10-16T01:41:15.806908+00:00",
+    "finished_utc": "2026-10-16T01:41:16.838168+00:00",
+    "return_code": 0,
+    "log": "provenance/intent_summary.log",
+    "sha256": "a860b1e8bf08e6ae17ff968aefac38b40a529fb6e0507b55b99f343620e75a21"
+  },
+  {
+    "step": "language_summary",
+    "command": [
+      "python",
+      "scripts/aggregate_language_comparison.py"
+    ],
+    "started_utc": "2026-10-16T01:41:16.838426+00:00",
+    "finished_utc": "2026-10-16T01:41:17.678818+00:00",
+    "return_code": 0,
+    "log": "provenance/language_summary.log",
+    "sha256": "c6a51ae99e13ab18e4741a8e85c3ca1021aeea97b2fe977dd58180c15800aedb"
+  },
+  {
+    "step": "catalogue_checks",
+    "command": [
+      "python",
+      "scripts/run_archive_tests.py"
+    ],
+    "started_utc": "2026-10-16T01:41:17.679140+00:00",
+    "finished_utc": "2026-10-16T01:41:19.483788+00:00",
+    "return_code": 0,
+    "log": "provenance/catalogue_checks.log",
+    "sha256": "4ce7f1c4b5d4f642a06cb27b58de7582f82550af97c338d4857d0c7f6649d673"
+  },
+  {
+    "step": "budget_trace",
+    "command": [
+      "python",
+      "scripts/run_budget_trace.py"
+    ],
+    "started_utc": "2026-10-16T01:41:19.484169+00:00",
+    "finished_utc": "2026-10-16T01:41:21.191529+00:00",
+    "return_code": 0,
+    "log": "provenance/budget_trace.log",
+    "sha256": "e564618ccd5bd8a77ec7372e955f5e6a4fc744f2d70c62951a4efbeb69f3548c"
+  },
+  {
+    "step": "simulation",
+    "command": [
+      "python",
+      "scripts/run_simulation.py"
+    ],
+    "started_utc": "2026-10-16T01:41:21.191950+00:00",
+    "finished_utc": "2026-10-16T01:41:26.316920+00:00",
+    "return_code": 0,
+    "log": "provenance/simulation.log",
+    "sha256": "791e6c3201f59bbe2f5cdff3ca94ce200178715d250b85b2e26a39e1e7a90969"
+  },
+  {
+    "step": "figures",
+    "command": [
+      "python",
+      "scripts/make_figures.py"
+    ],
+    "started_utc": "2026-10-16T01:41:26.317357+00:00",
+    "finished_utc": "2026-10-16T01:41:29.090402+00:00",
+    "return_code": 0,
+    "log": "provenance/figures.log",
+    "sha256": "6a8d01e511b20dfd37f2509a326d4013fe068b1a0634190b18d1ea4341484eef"
+  },
+  {
+    "step": "verification",
+    "command": [
+      "python",
+      "scripts/verify_results.py"
+    ],
+    "started_utc": "2026-10-16T01:41:29.090674+00:00",
+    "finished_utc": "2026-10-16T01:41:29.961767+00:00",
+    "return_code": 0,
+    "log": "provenance/verification.log",
+    "sha256": "d631f93562cfca7d8f22f96923f5ca79d039d9199770e23f224b8689c792dba6"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "pdf_pages_including_references": 8,
+  "bibliography_entries": 32,
+  "figures": 3,
+  "tables": 7,
+  "algorithms": 1,
+  "corpus_records": 108,
+  "contributors_aggregate": 8,
+  "participant_identifiers_detected": 0,
+  "original_workbooks_in_artifact": 0,
+  "identity_crosswalk_distributed": false,
+  "text_files_scanned": 74,
+  "pdf_author_metadata_empty": true,
+  "overfull_boxes": 0,
+  "core_tests_passed": 18,
+  "reproduction": {
+    "passed": true,
+    "verified_csv_rows": {
+      "simulation_macro.csv": 7,
+      "simulation_cells.csv": 112,
+      "simulation_sensitivity.csv": 36,
+      "simulation_convergence.csv": 64
+    },
+    "constraint_grid": "matched",
+    "budget_trace": "matched",
+    "semantic_aggregation": "matched",
+    "absolute_tolerance": 1e-08,
+    "relative_tolerance": 1e-09
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "study_id": "agentquant_static_hedging_v1",
+  "terminal_paths": 320000,
+  "cells": 16,
+  "paths_per_cell": 20000,
+  "paired_balanced_minus_unhedged_es5_improvement_pp": 19.56174272246522,
+  "conditional_bootstrap_percentile_interval_pp": [
+    19.449171640710063,
+    19.66250565165223
+  ],
+  "interpretation": "Monte Carlo uncertainty conditional on the 16 fixed synthetic cells and pricing assumptions; not live performance, human validation, or alpha.",
+  "config_sha256": "031fd1a1f61d8b40d7a748cbf50bbe15dc2ce8425de5f43afec7d3981c60762f",
+  "study_method": "two_objective_static_hedging"
+}

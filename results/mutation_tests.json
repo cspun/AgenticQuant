@@ -1,0 +1,187 @@
+{
+  "data_mutations": [
+    {
+      "mutation": "wrong_underlying",
+      "rejected": true,
+      "reasons": [
+        {
+          "instrument": "TSLA260821P00420000",
+          "reasons": [
+            "IDENTIFIER_SPEC_MISMATCH",
+            "WRONG_UNDERLYING"
+          ]
+        }
+      ]
+    },
+    {
+      "mutation": "wrong_type",
+      "rejected": true,
+      "reasons": [
+        {
+          "instrument": "TSLA260821P00420000",
+          "reasons": [
+            "WRONG_OPTION_TYPE"
+          ]
+        }
+      ]
+    },
+    {
+      "mutation": "wrong_strike",
+      "rejected": true,
+      "reasons": [
+        {
+          "instrument": "TSLA260821P00420000",
+          "reasons": [
+            "IDENTIFIER_SPEC_MISMATCH"
+          ]
+        }
+      ]
+    },
+    {
+      "mutation": "expired",
+      "rejected": true,
+      "reasons": [
+        {
+          "instrument": "TSLA260821P00420000",
+          "reasons": [
+            "EXPIRED",
+            "IDENTIFIER_SPEC_MISMATCH",
+            "MATURITY_MISMATCH"
+          ]
+        }
+      ]
+    },
+    {
+      "mutation": "negative_ask",
+      "rejected": true,
+      "reasons": [
+        {
+          "instrument": "TSLA260821P00420000",
+          "reasons": [
+            "CROSSED_QUOTE",
+            "INVALID_QUOTE_OR_STRIKE"
+          ]
+        }
+      ]
+    },
+    {
+      "mutation": "crossed",
+      "rejected": true,
+      "reasons": [
+        {
+          "instrument": "TSLA260821P00420000",
+          "reasons": [
+            "CROSSED_QUOTE"
+          ]
+        }
+      ]
+    },
+    {
+      "mutation": "nonfinite_ask",
+      "rejected": true,
+      "reasons": [
+        {
+          "instrument": "TSLA260821P00420000",
+          "reasons": [
+            "NONFINITE_QUOTE_OR_STRIKE"
+          ]
+        }
+      ]
+    },
+    {
+      "mutation": "missing_identifier",
+      "rejected": true,
+      "reasons": [
+        {
+          "instrument": "",
+          "reasons": [
+            "MISSING_IDENTIFIER"
+          ]
+        }
+      ]
+    },
+    {
+      "mutation": "invalid_multiplier",
+      "rejected": true,
+      "reasons": [
+        {
+          "instrument": "TSLA260821P00420000",
+          "reasons": [
+            "INVALID_MULTIPLIER"
+          ]
+        }
+      ]
+    },
+    {
+      "mutation": "maturity_mismatch",
+      "rejected": true,
+      "reasons": [
+        {
+          "instrument": "TSLA260821P00420000",
+          "reasons": [
+            "IDENTIFIER_SPEC_MISMATCH",
+            "MATURITY_MISMATCH"
+          ]
+        }
+      ]
+    }
+  ],
+  "structured_claim_mutations": [
+    {
+      "claim_field": "instrument_id",
+      "detected": true
+    },
+    {
+      "claim_field": "underlying",
+      "detected": true
+    },
+    {
+      "claim_field": "expiry",
+      "detected": true
+    },
+    {
+      "claim_field": "contracts",
+      "detected": true
+    },
+    {
+      "claim_field": "multiplier",
+      "detected": true
+    },
+    {
+      "claim_field": "risk_units",
+      "detected": true
+    },
+    {
+      "claim_field": "provenance",
+      "detected": true
+    },
+    {
+      "claim_field": "execution_status",
+      "detected": true
+    },
+    {
+      "claim_field": "strike",
+      "detected": true
+    },
+    {
+      "claim_field": "ask",
+      "detected": true
+    },
+    {
+      "claim_field": "premium",
+      "detected": true
+    },
+    {
+      "claim_field": "notional_coverage",
+      "detected": true
+    },
+    {
+      "claim_field": "stress_return_minus30",
+      "detected": true
+    }
+  ],
+  "data_rejected": 10,
+  "claims_detected": 13,
+  "correct_claims_pass": true,
+  "scope": "Engineered unit mutations. Structured claims only; no assertion that arbitrary free prose is comprehensively checked."
+}

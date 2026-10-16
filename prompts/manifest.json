@@ -1,0 +1,34 @@
+[
+  {
+    "path": "prompts/semantic_alignment.md",
+    "role": "rubric used to assign the released semantic ratings",
+    "evaluation_protocol": "single contextual, unblinded conversational assessment",
+    "model_snapshot": null,
+    "sampling_parameters": null,
+    "raw_model_transcript_available": false,
+    "sha256": "0165cbe3066c8d969b5642234d4b33d5b68d29bc46f68f00fcc14d311480f124"
+  },
+  {
+    "path": "prompts/fds_handoff_example.md",
+    "role": "prospective integration example",
+    "executed_for_reported_benchmark": false,
+    "sha256": "d56cbe1eabc15c78aac6069660a04149bde11383037dc448121d2d3f449da3ad"
+  },
+  {
+    "path": "prompts/report_claims_example.md",
+    "role": "prospective reporting example",
+    "executed_for_reported_benchmark": false,
+    "sha256": "7e9141f2fd27f52246926557384b0e5b32a6fb84f5bf7862e99cb21a51ba0493"
+  },
+  {
+    "path": "prompts/archived_report_prompt.txt",
+    "role": "archived report-prompt construction",
+    "executed_by_current_reproduction_pipeline": false,
+    "sha256": "76e199405936b4c3eae9fc30afe2d96a649c57bada2860ce10d6d39e611f40b9"
+  },
+  {
+    "path": null,
+    "role": "exact Direct and Product-Informed prompts for preliminary language comparison",
+    "available": false
+  }
+]

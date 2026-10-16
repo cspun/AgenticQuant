@@ -1,0 +1,33 @@
+{
+  "title": "Practitioner-written financial-intent corpus",
+  "narratives": 108,
+  "contributors": 8,
+  "candidate_actions": 324,
+  "templates": 57,
+  "collection": "Employees of one financial firm wrote narratives under instructions not to use generative AI.",
+  "scope": "Practitioner-authored financial intentions; not a record of verified customer transactions.",
+  "deidentification": {
+    "removed": [
+      "contributor names",
+      "contributor grouping",
+      "source-row references",
+      "original record identifiers",
+      "workbook metadata"
+    ],
+    "case_order": "shuffled",
+    "identifiers": "neutral release identifiers",
+    "text_changes": "leading list numbers removed; financial wording retained",
+    "private_identity_crosswalk_distributed": false
+  },
+  "candidate_order": "A, B, C retain the original within-narrative ranking.",
+  "assessment": {
+    "type": "language_model_semantic_assessment",
+    "independently_human_labelled": false,
+    "blinded": false,
+    "model_snapshot": null,
+    "sampling_parameters": null,
+    "aggregation_reproducible": true,
+    "historical_generation_reproducible": false
+  },
+  "unit": "Narrative; multiple narratives were contributed by each participant. Case independence is not assumed."
+}

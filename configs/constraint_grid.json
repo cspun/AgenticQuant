@@ -1,0 +1,33 @@
+{
+  "shares": [
+    10,
+    100,
+    150,
+    200
+  ],
+  "budgets_usd": [
+    0,
+    3000,
+    3500,
+    4000,
+    5000,
+    10000
+  ],
+  "terminal_loss_limits": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "minimum_coverages": [
+    0.5,
+    0.8,
+    1.0
+  ],
+  "maximum_coverage": 1.0,
+  "relative_spread_limits": [
+    0.005,
+    0.015,
+    0.03
+  ],
+  "horizon_days": 91
+}

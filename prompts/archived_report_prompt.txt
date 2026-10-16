@@ -1,0 +1,73 @@
+Archived report-prompt construction function. Retained for method provenance; not executed by the current study. Free variables refer to the original report context.
+
+def build_prompt(client, summary, products, comparison_df):
+    pt = ""
+    for p in products:
+        pt += f"""
+    Rank {p['rank']}: {p['product_name']}
+  - Contract symbol: {p['ticker']}
+  - Strike: {p['strike']} | Expiry: {p['expiry']}
+  - Delta (Black-Scholes): {p['delta']} | Gamma: {p['gamma']} | IV: {p['iv']}
+  - Hedge contracts: {p['hedge_contracts']} contracts
+    (to hedge {CLIENT_SHARES} shares of {TICKER}, client needs approximately {p['hedge_contracts']} put contracts; each contract represents {CONTRACT_MULTIPLIER} shares)
+  - Hedging cost: {p['hedging_cost']} | Variance reduction: {p['var_reduction']}%
+  - Score: {p['score']}
+"""
+    comparison_text = comparison_df.to_string(index=False)
+    return f"""You are a professional investment adviser.
+Write a clear hedging recommendation report based on the following analysis.
+
+CLIENT PROFILE:
+- Underlying: {client['underlying']} | Position: {client['direction']} ({CLIENT_SHARES} shares)
+- Holding period: {client['holding_period']} | Risk tolerance: {client['risk_tolerance']}
+- Max acceptable loss: {client['max_loss_pct']}%
+
+BACKTEST SUMMARY:
+- Horizon: {summary['horizon_days']} days
+- Unhedged portfolio volatility: {summary['vol_no_hedge']:.1f}% (annualised)
+- Total contracts evaluated: {summary['total']}
+- Price data: {summary['source']}
+- Delta method: Black-Scholes (using implied volatility from market data)
+
+RISK METRICS COMPARISON:
+{comparison_text}
+
+TOP RECOMMENDED PUT OPTIONS:
+{pt}
+
+Write a professional report with:
+1. Executive summary
+2. Client need and hedging objective
+3. Comparison between the original stock-only position and the hedged strategies
+4. How it works — explain that K=430 has the highest absolute delta ({top_products[0]['delta']}),
+   meaning it is most responsive to TSLA price movements. Use the phrase
+   "highest absolute delta" NOT "lowest delta" to describe this sensitivity.
+   Mention that the client needs approximately {top_products[0]['hedge_contracts']} contracts.
+5. Risk reduction explanation using volatility, maximum drawdown, VaR, and expected shortfall
+6. Cost and practical implementation
+7. Limitations, including Black-Scholes assumptions, data-source limitations, and contract rounding
+
+IMPORTANT:
+- The final recommendation MUST be Rank 1 from the TOP RECOMMENDED PUT OPTIONS list.
+- Do not recommend Rank 2 or Rank 3.
+- Rank 1 is selected because it has the highest cost-adjusted recommendation score.
+- Do not override the ranking based on absolute volatility reduction, variance reduction, strike price, or delta.
+- Do not call variance reduction the "score". Variance reduction is a percentage risk metric.
+- Never use the phrase "variance reduction score".
+- Use "recommendation score" only for the cost-adjusted score calculated as variance reduction divided by hedging cost.
+- Do not say the recommended option has the highest absolute delta unless this is explicitly true in the TOP RECOMMENDED PUT OPTIONS table.
+- Do not use delta as the main reason for ranking. Delta should only be explained as the option's sensitivity to the underlying stock price.
+- If discussing delta, say that a larger absolute delta means stronger sensitivity to the underlying price movement.
+- When reporting risk metrics, use only the exact values provided in the RISK METRICS COMPARISON table.
+- Do not calculate, infer, or invent new volatility, maximum drawdown, VaR, or Expected Shortfall numbers.
+- For the recommended Rank 1 hedge, quote Volatility, Max Drawdown, VaR95%, ES95%, and Variance Reduction exactly as shown in the comparison table.
+- The hedging cost is based on option premium using ask price and the standard contract multiplier. Do not say it includes transaction fees unless transaction fees are explicitly modeled.
+- Express costs in USD and round to two decimal places in the written report.
+- Do not use markdown syntax such as #, **, ---, or markdown tables. Use plain section headings only.
+- For contract quantity, explain that the model-estimated number of contracts is based on delta-adjusted exposure: contracts × 100 × |delta| ≈ shares hedged.
+- Do not say that only one contract is required simply because one option contract represents 100 shares.
+- Real trading requires whole contracts, so explain that the client may compare rounding down for a lower-cost partial hedge versus rounding up for stronger downside protection.
+- Do not directly recommend rounding up or rounding down unless the instruction is explicitly given.
+
+Tone: professional but accessible. English. Under 600 words.
+"""

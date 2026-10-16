@@ -1,0 +1,21 @@
+{
+  "unique_test_requests": 24,
+  "chat_sessions": 4,
+  "case_level_outputs": 96,
+  "scope": "Arithmetic aggregation of fixed summary counts; raw responses are not included.",
+  "conditions": {
+    "Direct": {
+      "n": 48,
+      "top1": 41,
+      "clarify": 38,
+      "fields": 32
+    },
+    "Product": {
+      "n": 48,
+      "top1": 48,
+      "clarify": 43,
+      "fields": 37
+    }
+  }
+}
+
